@@ -5,18 +5,12 @@ public class Professor {
     String nome;
 
     public void CalcularMedia (Aluno aluno) {
-        double prova1 = aluno.getNotaProvaJojos();
-        double prova2 = aluno.getNotaProvaNaruto();
-        double trabalho = aluno.getNotaTrabalhoHXH();
-        double media = aluno.getMedia();
-
-
-
+        double media = ((aluno.getNotaProvaJojos()) + aluno.getNotaProvaNaruto() + aluno.getNotaTrabalhoHXH()) / 3 ;
+          aluno.setMedia(media);
 
 
 
     }
-
     public void AplicarProvaFinal(Aluno aluno) {
         double media = aluno.getMedia();
         if (media >= 6) {
@@ -24,11 +18,21 @@ public class Professor {
 
 
         }
-        else System.out.println("prova final necessaria!");
 
+        else System.out.println("prova final necessaria!");
+        mediaFaltante(aluno);
     }
 
-    public Professor(boolean empregado, String nome, int notaProvaNaruto){
+    public void mediaFaltante(Aluno aluno){
+        if (aluno.getMedia() < 6) {
+                double faltam = 6 - aluno.getMedia();
+                System.out.println("Faltam " + faltam + " pontos para ser aprovado!.");
+
+        }
+    }
+
+
+    public Professor(boolean empregado, String nome){
         this.empregado = empregado;
         this.nome = nome;
 

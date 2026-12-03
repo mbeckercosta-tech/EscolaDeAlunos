@@ -1,11 +1,12 @@
 package Entities;
 
 public class Aluno {
+
     boolean matriculado;
     String nome;
-    private final double notaProvaNaruto;
-    private final double notaProvaJojos;
-    private final double notaTrabalhoHXH;
+    private double notaProvaNaruto;
+    private double notaProvaJojos;
+    private double notaTrabalhoHXH;
     private double media;
 
 
@@ -13,8 +14,9 @@ public class Aluno {
         return notaProvaNaruto;
     }
 
+
     public void setNotaProvaNaruto(double notaProvaNaruto) {
-        notaProvaNaruto = notaProvaNaruto;
+        this.notaProvaNaruto = notaProvaNaruto;
     }
 
     public double getNotaProvaJojos() {
@@ -22,7 +24,7 @@ public class Aluno {
     }
 
     public void setNotaProvaJojos(double notaProvaJojos) {
-        notaProvaJojos = notaProvaJojos;
+        this.notaProvaJojos = notaProvaJojos;
     }
 
     public double getNotaTrabalhoHXH() {
@@ -30,7 +32,8 @@ public class Aluno {
     }
 
     public void setNotaTrabalhoHXH(double notaTrabalhoHXH) {
-        notaTrabalhoHXH = notaTrabalhoHXH;
+        this.notaTrabalhoHXH = notaTrabalhoHXH;
+
     }
 
     public double getMedia() {
@@ -42,13 +45,13 @@ public class Aluno {
     }
 
 
-    public Aluno(boolean matriculado, String nome, int notaProvaJojos, int notaProvaNaruto, int notaTrabalhoHXH, int notaFinal) {
+    public Aluno(boolean matriculado, String nome, double notaProvaJojos, double notaProvaNaruto, double notaTrabalhoHXH) {
         this.matriculado = matriculado;
         this.nome = nome;
         this.notaProvaJojos = notaProvaJojos;
         this.notaProvaNaruto = notaProvaNaruto;
         this.notaTrabalhoHXH = notaTrabalhoHXH;
-        this.media = media;
+
 
     }
 }
